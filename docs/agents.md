@@ -21,7 +21,7 @@ of the tools.
 |---|---|---|
 | Does | studies, ads, strata, the optimisation loop | survey authoring, versions, participants, responses, messages |
 | Server | `https://vlab-study-conf-api.toixo.vlab.digital/mcp` | `https://fly-dashboard-api.vlab.digital/api/v1/mcp` |
-| Key from | Virtual Lab dashboard: **Connected Accounts → Add Connected Account → API Key** | Fly dashboard ([fly.vlab.digital](https://fly.vlab.digital)): **Connect → API Keys → Create** |
+| Key from | Virtual Lab dashboard: **Connected Accounts → Add Connected Account → API Key** | Fly dashboard ([fly.vlab.digital](https://fly.vlab.digital)): **Access → + New key** |
 | Environment variable used below | `VLAB_API_KEY` | `FLY_API_KEY` |
 | Full reference | [Virtual Lab MCP](/docs/vlab/reference/mcp/) | [Fly MCP](/docs/fly/reference/api/mcp/) |
 
@@ -32,6 +32,11 @@ password manager, or a `.env` file that is not committed to version control.
 Anyone holding a key can act as you. A lost key cannot be recovered; create a
 new one and revoke the old.
 :::
+
+Create the Fly key with the **Full study management** role. It covers
+everything an agent does — surveys, responses, exports, media, templates,
+bails, accounts — except creating and revoking API keys, which stays with you.
+The key lives 365 days; the Access page shows when it expires.
 
 Put both keys in your shell before starting the agent:
 
