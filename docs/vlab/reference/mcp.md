@@ -53,6 +53,13 @@ the server without a login shell, so a bare `"vlab"` may not be found on `PATH`.
 
 ### Or, without installing anything
 
+Claude on the web or in the Desktop app: **Settings → Connectors → Add custom
+connector**, with the URL `https://vlab-study-conf-api.toixo.vlab.digital/mcp`
+and the key sent as **Authorization: Bearer**. [Connecting an agent](/docs/agents/)
+has the steps and the plan limits.
+
+Claude Code:
+
 ```
 claude mcp add --transport http vlab https://vlab-study-conf-api.toixo.vlab.digital/mcp \
   --header "Authorization: Bearer $VLAB_API_KEY"
