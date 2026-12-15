@@ -17,14 +17,20 @@ token, the same rows, no separate credential.
 The server is remote only — there is no local process to install. It is
 **stateless streamable HTTP**: one request per call, no session to keep open.
 
+Claude on the web or in the Desktop app: **Settings → Connectors → Add custom
+connector**, with the URL `https://fly-dashboard-api.vlab.digital/api/v1/mcp`
+and the key sent as **Authorization: Bearer**. [Connecting an agent](/docs/agents/)
+has the steps and the plan limits.
+
 Claude Code:
 
 ```
-claude mcp add --transport http fly https://fly-dashboard-api.vlab.digital/api/v1/mcp \
+claude mcp add --scope user --transport http fly https://fly-dashboard-api.vlab.digital/api/v1/mcp \
   --header "Authorization: Bearer $FLY_API_KEY"
 ```
 
-Any client that reads a `.mcp.json` (or Claude Desktop's config) in JSON form:
+A project's `.mcp.json`, which Claude Code reads (Claude Desktop's config file
+runs only local programs, so it can't take this):
 
 ```json
 {
@@ -50,7 +56,7 @@ bearer_token_env_var = "FLY_API_KEY"
 ```
 
 See [Authentication](/docs/fly/reference/api/authentication/) to create a key —
-in the Fly dashboard under **Connect → API Keys**. There is no separate "MCP"
+in the Fly dashboard under **Access → + New key**. There is no separate "MCP"
 setting anywhere in the dashboard: the API key is the whole of the setup.
 
 To drive recruitment as well as surveys, connect the
