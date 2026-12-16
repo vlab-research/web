@@ -82,8 +82,9 @@ through both together, including Open Code.
 ## Getting a key
 
 There is no separate "MCP" setting in the dashboard: the API key is the whole of
-the setup. From the Virtual Lab dashboard, open **Connected Accounts**, click
-**Add Connected Account**, and choose **API Key** as the account type. The token is
+the setup. From the Virtual Lab dashboard ([studies.vlab.digital](https://studies.vlab.digital)),
+open **Access**, click **New API key**, pick a preset (**Agent — manage
+recruitment** for an agent that runs a study), and click **Create key**. The token is
 shown once — copy it somewhere safe before closing the dialog. The same page
 lists and revokes keys you have already created.
 

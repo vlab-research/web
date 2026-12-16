@@ -21,7 +21,7 @@ one of the tools.
 |---|---|---|
 | Does | studies, ads, strata, the optimisation loop | survey authoring, versions, participants, responses, messages |
 | Server URL | `https://vlab-study-conf-api.toixo.vlab.digital/mcp` | `https://fly-dashboard-api.vlab.digital/api/v1/mcp` |
-| Key from | Virtual Lab dashboard: **Connected Accounts → Add Connected Account → API Key** | Fly dashboard ([fly.vlab.digital](https://fly.vlab.digital)): **Access → + New key** |
+| Key from | Virtual Lab dashboard ([studies.vlab.digital](https://studies.vlab.digital)): **Access → New API key** | Fly dashboard ([fly.vlab.digital](https://fly.vlab.digital)): **Access → + New key** |
 | Full reference | [Virtual Lab MCP](/docs/vlab/reference/mcp/) | [Fly MCP](/docs/fly/reference/api/mcp/) |
 
 ::: warning
